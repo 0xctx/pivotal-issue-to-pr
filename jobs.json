@@ -1,0 +1,39 @@
+{
+ "db-health": {
+  "missing": []
+ },
+ "doctor": {
+  "kind": "doctor",
+  "last_end": "2026-12-30T04:30:01Z",
+  "last_status": "ok"
+ },
+ "learn": {
+  "missing": [
+   "CLOUDFLARE_AI_API_KEY"
+  ]
+ },
+ "piv": {
+  "missing": [
+   "CLOUDFLARE_AI_API_KEY"
+  ]
+ },
+ "prd": {
+  "missing": [
+   "CLOUDFLARE_AI_API_KEY"
+  ]
+ },
+ "site": {
+  "defer_since": null,
+  "defers": 0,
+  "every": null,
+  "kind": "script",
+  "last_end": "2026-12-30T04:30:01Z",
+  "last_start": "2026-12-30T04:29:45Z",
+  "last_status": "ok",
+  "missing": [],
+  "next_try": null,
+  "reason": "",
+  "run": "52679283750",
+  "waiting": {}
+ }
+}
