@@ -23,15 +23,15 @@
   "defers": 0,
   "every": "7d",
   "kind": "agent",
-  "last_end": "2026-12-30T09:32:10Z",
-  "last_start": "2026-12-30T09:31:50Z",
+  "last_end": "2026-12-31T15:27:14Z",
+  "last_start": "2026-12-31T15:27:00Z",
   "last_status": "needs-setup",
   "missing": [
    "CLOUDFLARE_AI_API_KEY"
   ],
   "next_try": null,
   "reason": "add the secret CLOUDFLARE_AI_API_KEY",
-  "run": "52721811937",
+  "run": "52990460488",
   "waiting": {}
  },
  "piv": {
